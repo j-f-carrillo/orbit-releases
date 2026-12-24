@@ -5,8 +5,24 @@ Tap Ctrl twice, type, press Enter.
 
 **[Download the latest version](https://github.com/j-f-carrillo/orbit-releases/releases/latest)**
 
-This page holds the downloads only. Orbit is free to use, but not open source;
-see [LICENSE.txt](LICENSE.txt). It is an early version, so expect rough edges.
+Orbit is free to use; see [LICENSE.txt](LICENSE.txt). It is an early version, so
+expect rough edges.
+
+## Where is the source code?
+
+I plan to make Orbit open source, but the code is not public yet. This page has
+the downloads only.
+
+I am not a Rust application developer by trade. The code I normally write is for
+private, internal company utilities, and I am building Orbit with Claude. AI is
+fantastic, but I don't feel I know enough about this project yet to be sure I
+wouldn't accidentally leak something or take on unnecessary risk by publishing
+the code. For an app that I may be the only one using, that doesn't seem worth it
+right now.
+
+If there is interest, I will make the code public eventually. If you would like
+to see that, please [open an issue](https://github.com/j-f-carrillo/orbit-releases/issues)
+and tell me.
 
 ## Install
 
