@@ -1,0 +1,17 @@
+Orbit
+Copyright (c) 2026 the author of Orbit. All rights reserved.
+
+You may download, install and use Orbit free of charge, at home or at work.
+You may share the unmodified download files as long as this file stays with them.
+You may not sell Orbit, or publish modified versions of its programs.
+
+The example plugin (calc) and the integration scripts (Nemo, Hyprland) that come
+with Orbit may be changed and reused freely.
+
+ORBIT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO
+THE EXTENT THE LAW ALLOWS, THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE ARISING FROM
+ITS USE.
+
+Orbit includes open-source software. Those parts are covered by their own
+licenses, listed in the "licenses" folder, and nothing above limits the rights
+these give you.
